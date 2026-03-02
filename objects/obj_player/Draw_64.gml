@@ -1,0 +1,5 @@
+draw_set_font(fnt_hud)
+draw_set_colour(c_yellow)
+draw_text(16, 16, "Resets: " + string(global.contador_reset))
+draw_set_font(-1)
+draw_set_colour(-1)

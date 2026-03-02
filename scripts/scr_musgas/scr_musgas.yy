@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_musgas",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_musgas",
+  "parent":{
+    "name":"caixa_as_bruxas",
+    "path":"caixa_as_bruxas.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

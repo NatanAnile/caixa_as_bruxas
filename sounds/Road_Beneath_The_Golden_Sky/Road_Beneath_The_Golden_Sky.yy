@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"Road_Beneath_The_Golden_Sky",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":176.36266,
+  "exportDir":"",
+  "name":"Road_Beneath_The_Golden_Sky",
+  "parent":{
+    "name":"musgas",
+    "path":"folders/audio/musgas.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"Road_Beneath_The_Golden_Sky.mp3",
+  "volume":1.0,
+}

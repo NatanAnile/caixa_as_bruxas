@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"Merchants_And_Innkeepers",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":182.89069,
+  "exportDir":"",
+  "name":"Merchants_And_Innkeepers",
+  "parent":{
+    "name":"musgas",
+    "path":"folders/audio/musgas.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"Merchants_And_Innkeepers.mp3",
+  "volume":1.0,
+}

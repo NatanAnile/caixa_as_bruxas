@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"muda_menu",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":1.3973923,
+  "exportDir":"",
+  "name":"muda_menu",
+  "parent":{
+    "name":"efritos",
+    "path":"folders/audio/efritos.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"muda_menu.wav",
+  "volume":1.0,
+}

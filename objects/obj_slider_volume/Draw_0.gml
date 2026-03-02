@@ -1,0 +1,1 @@
+draw_sprite(spr_barra, 0, x_barra, y_barra)

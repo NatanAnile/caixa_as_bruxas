@@ -1,0 +1,3 @@
+function DIMENSAO(){
+enum DIMENSAO {ORIGINAL, PARALELA}
+}
